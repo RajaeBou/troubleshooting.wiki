@@ -71,4 +71,47 @@ links file:///root/www.woodytoys.lab
 ![Links Error](https://github.com/RajaeBou/troubleshooting/blob/main/image/links.png)
 
 
-![Wireshark-DNS](https://github.com/RajaeBou/troubleshooting/blob/main/image/wireshark-dns.png)
+![Wireshark-DNS](https://github.com/RajaeBou/troubleshooting/blob/main/image/wireshark-2.png)
+
+### Description du problème
+
+* Le problème réside dans l'incapacité à résoudre le domaine woodytoys.lab,le serveur DNS local (192.168.0.2) ne possède pas d'enregistrements pour ce domaine, renvoyant une erreur NXDOMAIN.
+
+* ping et dig, indiquent que le serveur DNS local (192.168.0.2) ne possède pas d'enregistrements pour le domaine woodytoys.lab.
+
+### Proposition de solution 
+1. Utiliser la commande named-checkconf pour vérifier la configuration DNS.
+
+![](https://github.com/RajaeBou/troubleshooting/blob/main/image/checkzone-2.png)
+Ajouter la directive forward only; dans le fichier de configuration pour la zone '0.168.192.in-addr.arpa'.
+
+1. Utiliser la commande named-checkconf pour vérifier la configuration DNS.
+
+![](https://github.com/RajaeBou/troubleshooting/blob/main/image/checkconf.png)
+
+Ajouter la directive forward only; dans le fichier de configuration pour la zone '0.168.192.in-addr.arpa'.
+
+2.ajuster la configuration du serveur DNS:
+Modification du paramètre allow-query pour permettre à toutes les machines de faire des requêtes DNS.
+Validation de l'écoute sur toutes les interfaces .
+
+>Résultats obtenus :
+
+* Commande : dig -x 192.168.0.1
+ 
+![](https://github.com/RajaeBou/troubleshooting/blob/main/image/r%C3%A9sultat.png)
+
+* Commande : dig woodytoys.lab 
+
+![](https://github.com/RajaeBou/troubleshooting/blob/main/image/resultats2.png)
+
+* commande : dig @192.168.0.2 woodytoys.lab
+
+![](https://github.com/RajaeBou/troubleshooting/blob/main/image/resultat2.3.png)
+
+
+
+
+
+
+

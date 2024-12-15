@@ -71,8 +71,14 @@ Le résolveur tente de résoudre les requêtes localement avant de les transmett
 *Ajouter la directive forward only; dans le fichier de configuration pour la zone '0.168.192.in-addr.arpa'.
 image: only 
 
-* apres examiner le sous réseau j'ai remarque que le sous reseau n est pas bon , changer +ajouter image hassan + 
-Examiner la configuration de l'adresse IP dans allow-recursion et identifier qu'elle autorise un sous-réseau non conforme à celui attendu.
+*Après avoir examiné le sous-réseau, j'ai constaté qu'il n'est pas correct. Il faut vérifier la configuration de l'adresse IP dans la directive allow-recursion et identifier qu'elle autorise un sous-réseau qui ne correspond pas à celui attendu.
+![sous-d](https://github.com/user-attachments/assets/345f51c2-83c6-4c87-a4da-11149e6a33c8)
 
 
+# Résultats : 
+![résultat](https://github.com/user-attachments/assets/49ca6822-f651-4cd3-81a1-a8df07b09120)
+
+![test1](https://github.com/user-attachments/assets/d949c4e8-6840-44e6-a89f-a18746485278)
+
+![test1](https://github.com/user-attachments/assets/1f492e62-6cc3-4e15-b9ab-ed857c2ad819)
 
